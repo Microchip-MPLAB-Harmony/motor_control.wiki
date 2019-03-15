@@ -4,4 +4,4 @@
 
 [Harmony Configurator v3 User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
 
-[MPLAB Harmony 3 USB Stack](https://microchip-mplab-harmony.github.io/usb)
+[MPLAB Harmony 3 Motor Control](https://github.com/Microchip-MPLAB-Harmony/motor_control)
