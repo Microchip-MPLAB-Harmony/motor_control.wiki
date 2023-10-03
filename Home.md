@@ -15,4 +15,4 @@ microcontrollers. Users can use these demonstrations as a reference for
 developing their own motor control applications on Microchip's SAM series of
 microcontrollers using MPLAB Harmony 3.
  - [MPLAB Harmony 3 Motor Control](https://github.com/Microchip-MPLAB-Harmony/motor_control)
- - [MPLAB Harmony 3 Motor Control Help](https://microchip-mplab-harmony.github.io/motor_control/)
+ - [MPLAB Harmony 3 Motor Control Help](https://microchip-mplab-harmony.github.io/motor_control/GUID-7BBD04D6-F959-4DB3-986C-62130FAEF07C.html)
